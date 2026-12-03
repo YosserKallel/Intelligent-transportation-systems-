@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>its_route_planner</name>
+  <version>1.0.0</version>
+  <description>C++17 highway route and smooth lane-change waypoint planner for autonomous truck simulation.</description>
+  <maintainer email="yosserkallel03@gmail.com">Yosser Kallel</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>its_interfaces</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

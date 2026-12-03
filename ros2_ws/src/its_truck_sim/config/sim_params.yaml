@@ -1,0 +1,19 @@
+its_route_planner_node:
+  ros__parameters:
+    lane_width: 3.7
+    num_lanes: 3
+    planning_horizon_m: 90.0
+    waypoint_spacing_m: 3.0
+    max_speed_mps: 22.2
+
+its_decision_node:
+  ros__parameters:
+    cruise_speed_mps: 22.2
+    allow_lane_changes: true
+
+its_carla_bridge_node:
+  ros__parameters:
+    host: "127.0.0.1"
+    port: 2000
+    truck_blueprint: "vehicle.carlamotors.carlacola"
+    follow_camera: true

@@ -72,4 +72,4 @@ Comparing a simple keep-lane baseline against the lane-change planner over a 55 
 
 ## Note
 
-This project is only for simulation and learning purposes.
+This project is only for simulation and learning purposes. Released under the [MIT License](LICENSE).
